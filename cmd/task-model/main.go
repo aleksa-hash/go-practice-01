@@ -75,10 +75,10 @@ func main() {
 	fmt.Printf("Задач завершено: %d\n", count)
 
 	if findTaskByID(tasks, 99) == nil { //проверка случая когда нет совпадений ID
-		fmt.Println("Задача не найдена\n")
+		fmt.Println("Задача не найдена")
 	}
 	if tasksByStatus(tasks, "none") == nil { //проверка случая когда нет совпадений статуса
-		fmt.Println("Задача с таким статусом не найдена\n")
+		fmt.Println("Задача с таким статусом не найдена")
 	}
 	dones := tasksByStatus(tasks, "done")
 	if dones != nil {
