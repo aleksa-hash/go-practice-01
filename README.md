@@ -16,6 +16,7 @@
 | 03 | [Структуры, методы и указатели](cmd/task-model/README.md) |
 | 04 | [Интерфейсы, ошибки и консольное приложение](cmd/task-cli/README.md)|
 | 05 | [Пакеты, Git, JSON и первые тесты](cmd/task-cli-json/README.md) |
+| 06 | [PostgreSQL, SQL и связанные таблицы](sql/practice-06/README.md) |
 
 
 ## Проверка сборки и оформления
