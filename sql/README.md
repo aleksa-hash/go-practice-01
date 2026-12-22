@@ -13,12 +13,12 @@
 Готовые SQL запросы запускаются коммандами:
 
 ```text
-psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/01_schema.sql
-psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/02_seed.sql
-psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/03_select.sql
-psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/04_mutations.sql
-psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/05_verify.sql
-psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/06_assert_constraints.sql
+psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/practice-06/01_schema.sql
+psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/practice-06/02_seed.sql
+psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/practice-06/03_select.sql
+psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/practice-06/04_mutations.sql
+psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/practice-06/05_verify.sql
+psql -X -v ON_ERROR_STOP=1 -U postgres -d tasks_lab -f sql/practice-06/06_assert_constraints.sql
 > 
 ```
 
